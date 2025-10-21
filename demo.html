@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Window Objects Example</title>
+</head>
+<body>
+  <h1>Window Object Demo</h1>
+  <button onclick="runDemo()">Run Demo</button>
+
+  <script>
+    function runDemo() {
+      // 1. Alert
+      alert("Welcome to the demo!");
+
+      // 2. Prompt
+      let name = prompt("Enter a number?");
+      console.log("User entered name:", name);
+
+      // 3. Confirm
+      let choice = confirm("Do you want to print this page?");
+      console.log("Confirm result:", choice);
+
+      if (choice) {
+        // 4. Print
+        window.print();
+      } else {
+        console.warn("User canceled printing.");
+      }
+
+      // Extra console logs
+      console.log("Demo finished for:", name);
+      console.error("This is just a sample error log.");
+    }
+  </script>
+</body>
+</html>
